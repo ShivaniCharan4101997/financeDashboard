@@ -55,7 +55,13 @@ const Home = () => {
         <SummaryItem title="Expenses" amount={expenses} />
       </section>
 
-      <section className="content">
+      <section
+        style={{
+          display: "grid",
+          gridTemplateColumns: "2fr 1fr",
+          gap: "24px",
+        }}
+      >
         {/* Pot Card */}
         <div className="card">
           <div className="card-body">
